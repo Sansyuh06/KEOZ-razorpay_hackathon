@@ -1,6 +1,5 @@
 ---
 title: Keoz
-emoji: 🛡️
 colorFrom: blue
 colorTo: indigo
 sdk: gradio
